@@ -35,6 +35,8 @@ python --version
 
 ### 2. Instale as dependências
 pip install flask flask-restx flask-cors
+ou
+python -m pip install flask flask-restx flask-cors
 
 ### 3. Rode o servidor
 python app.py
